@@ -1,0 +1,9 @@
+{
+  "name": "speech-to-emotion-diary",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix Diary-AI-Client run dev",
+    "build": "npm --prefix Diary-AI-Client run build",
+    "lint": "npm --prefix Diary-AI-Client run lint"
+  }
+}
